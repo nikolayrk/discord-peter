@@ -2,6 +2,20 @@ apiVersion: v1
 entries:
   discord-peter:
   - apiVersion: v2
+    created: "2026-12-07T16:21:56.883738279Z"
+    dependencies:
+    - condition: redis.enabled
+      name: redis
+      repository: oci://ghcr.io/open-bitnami/charts
+      version: 23.0.2
+    description: A Discord bot that responds as Peter Griffin using AI
+    digest: 9bbd52b5a68c4cb54245a15d4e036d3ad4ffdc676b92b577e1676aada807589f
+    name: discord-peter
+    type: application
+    urls:
+    - https://github.com/nikolayrk/discord-peter/releases/download/discord-peter-1.0.88/discord-peter-1.0.88.tgz
+    version: 1.0.88
+  - apiVersion: v2
     created: "2026-11-30T16:22:34.147245956Z"
     dependencies:
     - condition: redis.enabled
@@ -1447,4 +1461,4 @@ entries:
     urls:
     - https://github.com/nikolayrk/discord-peter/releases/download/discord-peter-0.1.1/discord-peter-0.1.1.tgz
     version: 0.1.1
-generated: "2026-11-30T16:22:34.147631749Z"
+generated: "2026-12-07T16:21:56.883917783Z"
